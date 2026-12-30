@@ -288507,8 +288507,9 @@
           "overview": "",
           "url": "https://www.yout-ube.com/watch?v=aEoCaq7RGmc",
           "source": "YouTube",
-          "duration": 4180
 		  "country": "RO",
+          "duration": 4180
+
         },
         {
           "id": "TV0_ei8e3Jk",
@@ -290003,7 +290004,7 @@
           "rating": 0,
           "votes": 0,
           "poster": "https://i.ytimg.com/vi/c_J7W78sefw/hq2.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB1gSAAuADigIMCAAQARhHIEgoWTAP&rs=AOn4CLBpCfWVYyvhAD6wgOMq4Hzq0UBioA",
-		"genres":[ DESENE ANIMATE ],
+		"genres":[],
           "overview": "",
           "url": "https://www.yout-ube.com/watch?v=c_J7W78sefw",
           "source": "YouTube",
